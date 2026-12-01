@@ -3,7 +3,7 @@
 from flask import Flask
 
 from .db import init_db
-from .routes import register_lookup_routes register_routes
+from .routes import register_lookup_routes, register_routes
 
 
 def create_app(test_config=None):
