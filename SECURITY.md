@@ -5,10 +5,10 @@
 Only the default branch receives security fixes. Release tags are snapshots and are not patched individually. 
 
 
-Version   |  Supported |
----------- ------------
-'main'        yes
-older tags    no
+| Version | Supported |
+|---|---|
+| 'main' | yes |
+| older tags | no |
 
 ## Reporting a vulnerability
 
