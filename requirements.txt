@@ -1,3 +1,4 @@
+# versions pinned for the security audit
 Flask==2.2.2
 Werkzeug==2.2.2
 requests==2.19.1
